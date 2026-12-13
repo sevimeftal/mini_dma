@@ -11,3 +11,7 @@ with a complete UVM verification environment.
 make          # create the Vivado project in prj/ and open it
 make clean    # remove generated files
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
