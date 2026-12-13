@@ -17,18 +17,9 @@
 /prj/create_project.tcl
 /prj/defines.v
 
+/src/rtl/git_version.vh
 vivado_pid*.str
 vivado*.jou
 vivado*.log
 *.backup.jou
 *.backup.log
-
-# Standalone simulation outputs
-xsim.dir/
-.Xil/
-*.wdb
-*.vcd
-
-# Local editor / language-server settings
-.slang/local/
-.vscode/
